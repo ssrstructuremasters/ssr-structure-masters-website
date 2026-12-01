@@ -1,75 +1,145 @@
 <!doctype html>
-<html lang="en-ZA">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101b2b">
-  <meta name="description" content="SSR Structure Masters — modern ceiling designs and installation, TV stands, tiling and painting in Umtata and across the Eastern Cape. Contact us on WhatsApp for a quotation.">
-  <meta name="robots" content="index,follow">
-  <title>SSR Structure Masters | Ceiling Designer in Umtata</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="SSR Structure Masters offers modern ceiling design and installation, TV stands, kitchen cupboards, painting and tiling in Mthatha and the Eastern Cape.">
+  <meta name="theme-color" content="#101a2b">
+  <title>SSR Structure Masters | Mthatha & Eastern Cape</title>
+  <style>
+    :root{--navy:#101a2b;--navy2:#17263d;--gold:#d7ad55;--ink:#182234;--muted:#667085;--paper:#f6f7f9;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+    a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:rgba(16,26,43,.97);color:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(215,173,85,.35)}
+    .nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:900;letter-spacing:.08em;font-size:1.08rem}.brand span{color:var(--gold)}
+    nav{display:flex;gap:22px;align-items:center}nav a{text-decoration:none;font-size:.92rem;color:#e9edf4}
+    .hero{background:linear-gradient(115deg,rgba(12,21,36,.96),rgba(16,26,43,.78)),url('images/ceiling-blue-led-1.jpeg') center/cover;color:#fff;padding:92px 0 88px}
+    .eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem}
+    h1{font-size:clamp(2.3rem,6vw,4.5rem);line-height:1.05;max-width:780px;margin:15px 0 18px}
+    .hero p{max-width:650px;color:#e2e7ef;font-size:1.08rem}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .btn{display:inline-block;text-decoration:none;padding:13px 20px;border-radius:5px;font-weight:700}
+    .btn.gold{background:var(--gold);color:#101a2b}.btn.outline{border:1px solid #fff;color:#fff}
+    section{padding:68px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 34px}
+    h2{font-size:clamp(1.8rem,4vw,2.5rem);margin:0 0 10px;color:var(--navy)}
+    .section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+    .service{background:#fff;border:1px solid #e6e9ef;border-radius:9px;padding:22px 16px;min-height:130px}
+    .service strong{display:block;color:var(--navy);margin-bottom:6px}.service p{margin:0;color:var(--muted);font-size:.9rem}
+    #work{background:#fff}
+    .filters{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:0 0 25px}
+    .filter{border:1px solid #d8dde6;background:#fff;padding:9px 15px;border-radius:30px;cursor:pointer;color:var(--navy);font-weight:700}
+    .filter.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .photo{margin:0;border:1px solid #e3e7ee;border-radius:9px;overflow:hidden;background:#f7f8fa}
+    .photo[hidden]{display:none}
+    .photo button{display:block;width:100%;height:300px;border:0;background:#eef1f5;padding:0;cursor:zoom-in}
+    .photo img{width:100%;height:100%;object-fit:contain;display:block}
+    .photo figcaption{padding:12px 14px;background:#fff;font-weight:700;color:var(--navy)}
+    .note{font-size:.88rem;color:var(--muted);text-align:center;margin:20px 0 0}
+    .about{display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center}
+    .about p{color:#566174}.about-card{background:var(--navy);color:#fff;padding:28px;border-radius:10px;border-left:4px solid var(--gold)}
+    .about-card strong{color:var(--gold);font-size:1.15rem}
+    #contact{background:var(--navy);color:#fff;text-align:center}
+    #contact h2{color:#fff}#contact p{color:#d6dce6;max-width:620px;margin:0 auto 22px}
+    footer{background:#0b1220;color:#aeb8c8;text-align:center;padding:22px;font-size:.85rem}
+    .viewer{position:fixed;inset:0;background:rgba(4,8,15,.94);display:none;align-items:center;justify-content:center;padding:20px;z-index:30}
+    .viewer.open{display:flex}.viewer img{max-width:96vw;max-height:88vh;object-fit:contain}
+    .close{position:absolute;top:14px;right:18px;background:#fff;border:0;border-radius:50%;width:42px;height:42px;font-size:1.5rem;cursor:pointer}
+    @media(max-width:850px){.services{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}}
+    @media(max-width:560px){.nav{padding:13px 0;align-items:flex-start;flex-direction:column}.nav nav{gap:15px;flex-wrap:wrap}.hero{padding:68px 0}.gallery{grid-template-columns:1fr}.photo button{height:290px}section{padding:54px 0}.services{grid-template-columns:1fr 1fr}}
+  </style>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="SSR Structure Masters home"><span class="brand-mark">SSR</span><span class="brand-name">STRUCTURE<br>MASTERS</span></a>
-    <nav aria-label="Main navigation"><a href="#services">Services</a><a href="#work">Our work</a><a href="#contact">Contact</a></nav>
-    <a class="header-cta" href="https://wa.me/27792851517?text=Hello%20SSR%20Structure%20Masters%2C%20I%20would%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener">WhatsApp us <span>↗</span></a>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span> UMTATA · EASTERN CAPE</p>
-        <h1>Ceilings that<br><em>change the room.</em></h1>
-        <p class="hero-intro">Modern ceiling designs and quality workmanship for homes and spaces across the Eastern Cape.</p>
-        <div class="hero-actions"><a class="button button-gold" href="https://wa.me/27792851517?text=Hello%20SSR%20Structure%20Masters%2C%20I%20would%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener">Request a quotation <span>↗</span></a><a class="text-link" href="#work">View our work <span>↓</span></a></div>
-        <div class="hero-note"><span class="note-line"></span><span>Serving Umtata and the Eastern Cape</span></div>
+<header>
+  <div class="wrap nav">
+    <div class="brand"><span>SSR</span> STRUCTURE MASTERS</div>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a><a href="#work">Our Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Mthatha · Eastern Cape</div>
+      <h1>Quality workmanship. Beautiful spaces.</h1>
+      <p>Modern ceiling design and installation, kitchen cupboards, TV stands, painting and tiling for homes and businesses.</p>
+      <div class="actions">
+        <a class="btn gold" href="https://wa.me/27792851517?text=Hello%20SSR%20Structure%20Masters%2C%20I%20would%20like%20a%20quotation.">Request a quotation</a>
+        <a class="btn outline" href="#work">View our work</a>
       </div>
-      <div class="hero-image-wrap"><img src="images/ceiling-design-1.jpg" alt="Modern ceiling design with blue LED lighting by SSR Structure Masters"><div class="image-tag"><span>01</span> CEILING DESIGN</div></div>
-      <div class="hero-stamp">SSR<br><small>STRUCTURE<br>MASTERS</small></div>
-    </section>
+    </div>
+  </section>
 
-    <section class="services section-pad" id="services">
-      <div class="section-heading"><p class="eyebrow">WHAT WE DO</p><h2>Our <em>services.</em></h2><p>Practical finishing and modern design for your space.</p></div>
-      <div class="service-grid">
-        <article class="service-item"><span>01</span><h3>Modern Ceilings</h3><p>Ceiling design and installation to give your space a clean, modern finish.</p></article>
-        <article class="service-item"><span>02</span><h3>Modern TV Stands</h3><p>Contemporary TV wall and entertainment-unit designs.</p></article>
-        <article class="service-item"><span>03</span><h3>Tiling</h3><p>Neat tiling finishes for your home or project.</p></article>
-        <article class="service-item"><span>04</span><h3>Painting</h3><p>Painting services to complete and refresh your space.</p></article>
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What we do</div><h2>Our services</h2><p>Practical workmanship and clean finishes for your space.</p></div>
+      <div class="services">
+        <article class="service"><strong>Ceiling design & installation</strong><p>Modern ceiling designs and finishing.</p></article>
+        <article class="service"><strong>TV stands</strong><p>Modern TV feature walls and stands.</p></article>
+        <article class="service"><strong>Kitchen cupboards</strong><p>Kitchen cupboard installations.</p></article>
+        <article class="service"><strong>Painting</strong><p>Interior and exterior painting.</p></article>
+        <article class="service"><strong>Tiling</strong><p>Floor and wall tiling.</p></article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="work section-pad" id="work">
-      <div class="work-heading"><div><p class="eyebrow">SELECTED PROJECTS</p><h2>Work that speaks<br><em>for itself.</em></h2></div><p>Real project images from SSR Structure Masters. Explore our ceiling designs and TV stand work.</p></div>
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Our projects</div><h2>Work we're proud of</h2><p>These are project photos supplied by SSR Structure Masters. Tap any photo to view it larger and more clearly.</p></div>
+      <div class="filters" aria-label="Filter project photos">
+        <button class="filter active" data-filter="all">All work</button>
+        <button class="filter" data-filter="ceiling">Ceilings</button>
+        <button class="filter" data-filter="kitchen">Kitchen cupboards</button>
+        <button class="filter" data-filter="tv">TV stands</button>
+      </div>
       <div class="gallery">
-        <figure><img loading="lazy" src="images/project-01.jpg" alt="Ceiling Design by SSR Structure Masters"><figcaption><span>CEILING DESIGN</span><b>SSR Structure Masters project.</b></figcaption></figure>
-        <figure><img loading="lazy" src="images/project-02.jpg" alt="Ceiling Design by SSR Structure Masters"><figcaption><span>CEILING DESIGN</span><b>SSR Structure Masters project.</b></figcaption></figure>
-        <figure><img loading="lazy" src="images/project-03.jpg" alt="Ceiling Design by SSR Structure Masters"><figcaption><span>CEILING DESIGN</span><b>SSR Structure Masters project.</b></figcaption></figure>
-        <figure><img loading="lazy" src="images/project-04.jpg" alt="Ceiling Design by SSR Structure Masters"><figcaption><span>CEILING DESIGN</span><b>SSR Structure Masters project.</b></figcaption></figure>
-        <figure><img loading="lazy" src="images/project-05.jpg" alt="Ceiling Design by SSR Structure Masters"><figcaption><span>CEILING DESIGN</span><b>SSR Structure Masters project.</b></figcaption></figure>
-        <figure><img loading="lazy" src="images/project-06.jpg" alt="Ceiling Design by SSR Structure Masters"><figcaption><span>CEILING DESIGN</span><b>SSR Structure Masters project.</b></figcaption></figure>
-        <figure><img loading="lazy" src="images/project-07.jpg" alt="Tv Stand by SSR Structure Masters"><figcaption><span>TV STAND</span><b>SSR Structure Masters project.</b></figcaption></figure>
-        <figure><img loading="lazy" src="images/project-08.jpg" alt="Tiling & Flooring by SSR Structure Masters"><figcaption><span>TILING & FLOORING</span><b>SSR Structure Masters project.</b></figcaption></figure>
-        <figure><img loading="lazy" src="images/project-09.jpg" alt="Tiling & Flooring by SSR Structure Masters"><figcaption><span>TILING & FLOORING</span><b>SSR Structure Masters project.</b></figcaption></figure>
-        <figure><img loading="lazy" src="images/project-10.jpg" alt="Tiling & Flooring by SSR Structure Masters"><figcaption><span>TILING & FLOORING</span><b>SSR Structure Masters project.</b></figcaption></figure>
-        <figure><img loading="lazy" src="images/project-11.jpg" alt="Tiling & Flooring by SSR Structure Masters"><figcaption><span>TILING & FLOORING</span><b>SSR Structure Masters project.</b></figcaption></figure>
-        <figure><img loading="lazy" src="images/project-12.jpg" alt="Project Photo by SSR Structure Masters"><figcaption><span>PROJECT PHOTO</span><b>SSR Structure Masters project.</b></figcaption></figure>
-        <figure><img loading="lazy" src="images/project-13.jpg" alt="Project Photo by SSR Structure Masters"><figcaption><span>PROJECT PHOTO</span><b>SSR Structure Masters project.</b></figcaption></figure>
+        <figure class="photo" data-category="kitchen"><button aria-label="View kitchen cupboards photo"><img src="images/kitchen-cupboards.jpeg" alt="Modern grey kitchen cupboards installed by SSR Structure Masters" loading="lazy"></button><figcaption>Kitchen cupboards</figcaption></figure>
+        <figure class="photo" data-category="ceiling"><button aria-label="View blue LED ceiling photo"><img src="images/ceiling-blue-led-1.jpeg" alt="Modern ceiling with blue LED lighting" loading="lazy"></button><figcaption>Blue LED ceiling design</figcaption></figure>
+        <figure class="photo" data-category="ceiling"><button aria-label="View geometric ceiling photo"><img src="images/ceiling-geometric.jpeg" alt="Geometric ceiling design with recessed lighting" loading="lazy"></button><figcaption>Geometric ceiling design</figcaption></figure>
+        <figure class="photo" data-category="ceiling"><button aria-label="View circular ceiling photo"><img src="images/ceiling-circular-led.jpeg" alt="Circular ceiling design with LED lighting" loading="lazy"></button><figcaption>Circular LED ceiling</figcaption></figure>
+        <figure class="photo" data-category="ceiling"><button aria-label="View ceiling installation photo"><img src="images/ceiling-installation-team.jpeg" alt="Ceiling installation work in progress" loading="lazy"></button><figcaption>Ceiling installation in progress</figcaption></figure>
+        <figure class="photo" data-category="ceiling"><button aria-label="View ceiling detail photo"><img src="images/ceiling-detail.jpeg" alt="Detailed white ceiling design" loading="lazy"></button><figcaption>Ceiling finishing</figcaption></figure>
+        <figure class="photo" data-category="tv"><button aria-label="View TV stand photo"><img src="images/tv-stand-1.jpeg" alt="Modern white TV stand and feature wall" loading="lazy"></button><figcaption>Modern TV stand</figcaption></figure>
+        <figure class="photo" data-category="tv"><button aria-label="View second TV stand photo"><img src="images/tv-stand-2.jpeg" alt="Modern TV feature wall and floating stand" loading="lazy"></button><figcaption>TV feature wall</figcaption></figure>
+        <figure class="photo" data-category="ceiling"><button aria-label="View gold LED ceiling photo"><img src="images/ceiling-gold-led.jpeg" alt="Ceiling with warm gold LED lighting" loading="lazy"></button><figcaption>Warm LED ceiling design</figcaption></figure>
       </div>
-    </section>
+      <p class="note">Painting and tiling are listed in our services. Project photos for those services can be added when available.</p>
+    </div>
+  </section>
 
-    <section class="statement"><p class="eyebrow">SSR STRUCTURE MASTERS</p><h2>Good design.<br><em>Quality workmanship.</em></h2><p>Based in Umtata. Serving the Eastern Cape Province.</p></section>
+  <section id="about">
+    <div class="wrap about">
+      <div><div class="eyebrow">About SSR</div><h2>Built around quality workmanship</h2><p>SSR Structure Masters is based in Mthatha, Eastern Cape. We focus on modern ceiling design and installation, along with selected interior finishing services for homes and commercial spaces.</p><p>Looking for a ceiling designer in Mthatha? Get in touch and tell us about your project.</p></div>
+      <div class="about-card"><strong>Let's discuss your project.</strong><p>Send us a WhatsApp message for a quotation. If you already have measurements, include the length and width of each room and its name.</p><a class="btn gold" href="https://wa.me/27792851517?text=Hello%20SSR%20Structure%20Masters%2C%20I%20would%20like%20to%20discuss%20a%20project.">Chat on WhatsApp</a></div>
+    </div>
+  </section>
 
-    <section class="contact section-pad" id="contact">
-      <div><p class="eyebrow">LET'S TALK ABOUT YOUR PROJECT</p><h2>Ready to improve<br><em>your space?</em></h2><p class="contact-copy">Contact us for a quotation. Tell us what you have in mind and we'll take it from there.</p></div>
-      <div class="contact-card"><span class="contact-label">CALL OR WHATSAPP</span><a class="phone" href="tel:+27792851517">079 285 1517</a><a class="button button-gold full" href="https://wa.me/27792851517?text=Hello%20SSR%20Structure%20Masters%2C%20I%20would%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener">Request a quotation <span>↗</span></a><p>Umtata, Eastern Cape<br>Serving the Eastern Cape Province</p></div>
-    </section>
-  </main>
-
-  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">SSR</span><span class="brand-name">STRUCTURE<br>MASTERS</span></a><p>© <span id="year">2026</span> SSR Structure Masters. All rights reserved.</p><a href="#home">Back to top ↑</a></footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <section id="contact">
+    <div class="wrap"><div class="eyebrow">Contact</div><h2>Ready to improve your space?</h2><p>Contact SSR Structure Masters in Mthatha, Eastern Cape, to discuss your project and request a quotation.</p><a class="btn gold" href="https://wa.me/27792851517?text=Hello%20SSR%20Structure%20Masters%2C%20I%20would%20like%20a%20quotation.">WhatsApp: 079 285 1517</a></div>
+  </section>
+</main>
+<footer>© <span id="year"></span> SSR Structure Masters · Mthatha, Eastern Cape</footer>
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Enlarged project photo"><button class="close" id="close" aria-label="Close photo">×</button><img id="largePhoto" alt="Enlarged project photo"></div>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const filters = document.querySelectorAll('.filter');
+  const photos = document.querySelectorAll('.photo');
+  filters.forEach(btn => btn.addEventListener('click', () => {
+    filters.forEach(b => b.classList.remove('active')); btn.classList.add('active');
+    photos.forEach(photo => photo.hidden = btn.dataset.filter !== 'all' && photo.dataset.category !== btn.dataset.filter);
+  }));
+  const viewer = document.getElementById('viewer'), large = document.getElementById('largePhoto');
+  document.querySelectorAll('.photo button').forEach(btn => btn.addEventListener('click', () => {
+    const img = btn.querySelector('img'); large.src = img.src; large.alt = img.alt;
+    viewer.classList.add('open'); document.body.style.overflow = 'hidden';
+  }));
+  function closeViewer(){viewer.classList.remove('open');large.src='';document.body.style.overflow='';}
+  document.getElementById('close').addEventListener('click', closeViewer);
+  viewer.addEventListener('click', e => {if(e.target === viewer) closeViewer();});
+  document.addEventListener('keydown', e => {if(e.key === 'Escape') closeViewer();});
+</script>
 </body>
 </html>
